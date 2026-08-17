@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pio run:*)",
+      "Bash(python -m platformio run)",
+      "Bash(pip show:*)",
+      "Bash(where pio:*)"
+    ]
+  }
+}
